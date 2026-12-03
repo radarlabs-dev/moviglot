@@ -12,9 +12,9 @@
 </head>
 <body>
   <h1>Moviglot – Privacy Policy</h1>
-  <p class="muted">Last updated: November 28, 2026</p>
+  <p class="muted">Last updated: December 3, 2026</p>
 
-  <p>Moviglot is a browser extension that shows dual-language subtitles on YouTube and helps users learn vocabulary. This policy explains what data the extension handles.</p>
+  <p>Moviglot is a browser extension that shows dual-language subtitles on YouTube, Netflix, Udemy and other video and course sites (for example Coursera, edX, TED, Vimeo, Bilibili, Teachable and other TV, video and course sites listed in the extension, plus course sites you enable yourself) and helps users learn vocabulary. This policy explains what data the extension handles.</p>
 
   <h2>Data we collect</h2>
   <p>Moviglot does not collect, sell or share personal data. There are no accounts, analytics or tracking.</p>
@@ -24,31 +24,48 @@
   <p>Your extension settings (for example target language, font size and on/off switches) are stored with the browser's sync storage. If browser sync is turned on in your browser account (for example Google Chrome sync, Microsoft Edge sync or a Firefox account), your browser may synchronize these settings between your own devices. Moviglot has no access to that account.</p>
 
   <h2>Translation requests</h2>
-  <p>Words are sent to Google Translate (translate.googleapis.com) only so their translations can be shown:</p>
+  <p>Text is sent to Google Translate (translate.googleapis.com) only so its translation can be shown:</p>
   <ul>
     <li>when you click a subtitle word, that single word is sent;</li>
-    <li>when you use Teacher mode to create a worksheet, the selected vocabulary words from the video (up to the number you choose) are sent in a batch.</li>
+    <li>when you use Teacher mode to create a worksheet, the selected vocabulary words from the video (up to the number you choose) are sent in a batch;</li>
+    <li>on Netflix, the translation line uses Netflix's own subtitle track in your chosen translation language whenever the Netflix player has made that track available, and then nothing is sent. If no such track is available (the title has no subtitles in that language, or Netflix has not loaded them, since it loads only some languages at a time), the subtitle lines of the episode or film you are watching are sent in batches so the translation line can be shown.</li>
+    <li>on Udemy and the other supported video and course sites, the translation line uses the video's own subtitle track in your chosen translation language when it has one, and then nothing is sent. Otherwise the subtitle lines of the video you are watching are sent in batches so the translation line can be shown.</li>
   </ul>
-  <p>Full sentences, video titles, your browsing history and your identity are not sent by Moviglot. Google's own privacy policy applies to these requests.</p>
-  <p>Subtitle tracks and their translations are loaded from YouTube (youtube.com) in the same way the YouTube player loads them.</p>
+  <p>If a Google Translate request fails or is rate limited, the same text is sent to Microsoft Translator (edge.microsoft.com, api-edge.cognitive.microsofttranslator.com) instead. Recent translations are kept in a cache in your browser so the same text is not sent twice.</p>
+  <p>Video titles, your browsing history, your account details on any of these sites and your identity are not sent by Moviglot. Google's and Microsoft's own privacy policies apply to these requests.</p>
+
+  <h2>Translation on web pages (optional)</h2>
+  <p>This is off by default. If you turn it on in the popup, your browser asks you to allow access to all sites. A small translate button then appears next to text you select on a page. Only the text you select and click the button for is sent for translation. Moviglot does not read or send anything else on these pages.</p>
+
+  <h2>Your own Gemini API key (optional)</h2>
+  <p>You can paste your own Google AI Studio API key in the popup. The key is stored only on your device (local browser storage, not sync) and is never sent to us. When you ask for an AI explanation, or if you choose to use Gemini for subtitle translation, the word, its sentence or the subtitle lines are sent from your own account directly to Google's Gemini API (generativelanguage.googleapis.com). Google's terms for the Gemini API apply to these requests. You can remove the key at any time.</p>
+
+  <h2>Anki</h2>
+  <p>If you click "Connect Anki", Moviglot can send flashcards to the AnkiConnect add-on of the Anki app running on your own computer (127.0.0.1). A card contains the word, its translation, the sentence and its translation, a link to the video, and, when you use the ➕ Anki button while watching, a short recording of that sentence's audio and a screenshot of the video. These go only to Anki on your computer, never to us.</p>
+  <p>Subtitle tracks are loaded from YouTube (youtube.com), Netflix (netflix.com and its video servers), Udemy (udemy.com and its content servers, udemycdn.com) and the other supported sites and their video players in the same way their own players load them; Moviglot reads the subtitle files those players download. Moviglot runs only on the supported sites and on sites you enable yourself with "Enable on this site" in the popup (permission is asked for that single site, and you can turn it off at any time). Apart from loading subtitles, showing its own subtitle layer and transcript panel (and hiding the site's own subtitles while it does so) and reading the video title for Teacher mode worksheets, Moviglot does not read or change anything on these sites.</p>
 
   <h2>Text-to-speech</h2>
   <p>The listen button uses your browser's built-in speech engine. Depending on your browser and the voice it chooses, the browser may use an online voice service from its vendor.</p>
 
   <h2>Student codes</h2>
-  <p>A student code is a text that contains the word list itself (words, translations, example sentences and the video link). It is not uploaded anywhere; it is shared only if you copy and send it to someone.</p>
+  <p>A student code is a text that contains the word list itself (words, translations, example sentences, the video title and the video link). It is not uploaded anywhere; it is shared only if you copy and send it to someone.</p>
 
   <h2>Contact</h2>
   <p>Questions: <a href="mailto:whoischannelinfo@gmail.com">whoischannelinfo@gmail.com</a></p>
 
   <hr>
   <h1>Moviglot – Gizlilik Politikası</h1>
+  <p>Moviglot; YouTube, Netflix, Udemy ve diğer TV, video ve kurs sitelerinde (örneğin Coursera, edX, TED, Vimeo, Bilibili, Teachable ve kendin açtığın kurs siteleri) çift dilli altyazı gösteren ve kelime öğrenmeye yardım eden bir tarayıcı eklentisidir.</p>
   <p>Moviglot kişisel veri toplamaz, satmaz veya paylaşmaz. Hesap, analiz ya da takip sistemi yoktur.</p>
   <p><b>Tarayıcıda saklanan veriler:</b> Kaydettiğin kelimeler ve tekrar ilerlemen tarayıcında saklanır; bize veya işlettiğimiz bir sunucuya gönderilmez. Yalnızca sen dışa aktarırsan (CSV, Quizlet kopyalama) ya da bir öğrenci kodu paylaşırsan cihazından çıkar.</p>
   <p><b>Ayarlar:</b> Eklenti ayarların (hedef dil, yazı boyutu, açma/kapama seçenekleri gibi) tarayıcının senkronizasyon depolamasında tutulur. Tarayıcı hesabında eşitleme açıksa (Chrome, Edge veya Firefox hesabı gibi) tarayıcın bu ayarları kendi cihazların arasında eşitleyebilir. Moviglot'ın bu hesaba erişimi yoktur.</p>
-  <p><b>Çeviri istekleri:</b> Kelimeler yalnızca çevirisinin gösterilmesi için Google Translate'e (translate.googleapis.com) gönderilir: altyazıda bir kelimeye tıkladığında yalnızca o kelime; öğretmen modunda çalışma yaprağı oluşturduğunda ise videodan seçilen kelimeler (seçtiğin sayı kadar) toplu olarak gönderilir. Tam cümleler, video başlıkları, gezinme geçmişin ve kimliğin Moviglot tarafından gönderilmez. Bu istekler için Google'ın gizlilik politikası geçerlidir.</p>
+  <p><b>Çeviri istekleri:</b> Metin yalnızca çevirisinin gösterilmesi için Google Translate'e (translate.googleapis.com) gönderilir: altyazıda bir kelimeye tıkladığında yalnızca o kelime; öğretmen modunda çalışma yaprağı oluşturduğunda videodan seçilen kelimeler (seçtiğin sayı kadar) toplu olarak; Netflix'te çeviri satırı için, Netflix oynatıcısı seçtiğin çeviri dilindeki altyazıyı kullanılabilir hale getirdiyse Netflix'in kendi altyazısı kullanılır ve hiçbir şey gönderilmez. Böyle bir altyazı yoksa (yapımın o dilde altyazısı yoksa ya da Netflix onu henüz yüklemediyse; Netflix aynı anda yalnızca bazı dilleri yükler) çeviri satırını gösterebilmek için izlediğin bölümün veya filmin altyazı satırları parça parça gönderilir. Udemy ve desteklenen diğer video/kurs sitelerinde de aynısı geçerlidir: videonun seçtiğin çeviri dilinde kendi altyazısı varsa o kullanılır ve hiçbir şey gönderilmez; yoksa izlediğin videonun altyazı satırları parça parça gönderilir. Google Translate isteği başarısız olursa ya da istek sınırına takılırsa aynı metin yerine Microsoft Translator'a gönderilir. Son çeviriler, aynı metin iki kez gönderilmesin diye tarayıcında önbellekte tutulur. Video başlıkları, gezinme geçmişin, bu sitelerdeki hesap bilgilerin ve kimliğin Moviglot tarafından gönderilmez. Bu istekler için Google'ın ve Microsoft'un gizlilik politikaları geçerlidir.</p>
+  <p><b>Web sayfalarında çeviri (isteğe bağlı):</b> Varsayılan olarak kapalıdır. Popup'tan açarsan tarayıcın tüm sitelere erişim izni ister. Sonra bir sayfada metin seçince yanında küçük bir çeviri düğmesi çıkar. Yalnızca seçip düğmeye tıkladığın metin çeviri için gönderilir; Moviglot bu sayfalarda başka hiçbir şeyi okumaz veya göndermez.</p>
+  <p><b>Kendi Gemini API anahtarın (isteğe bağlı):</b> Popup'a kendi Google AI Studio anahtarını yapıştırabilirsin. Anahtar yalnızca cihazında (yerel tarayıcı depolaması, eşitlenmez) saklanır ve bize asla gönderilmez. Yapay zekâ açıklaması istediğinde ya da altyazı çevirisinde Gemini'yi seçtiysen kelime, cümlesi veya altyazı satırları kendi hesabından doğrudan Google'ın Gemini API'sine (generativelanguage.googleapis.com) gider. Bu istekler için Google'ın Gemini API koşulları geçerlidir. Anahtarı istediğin zaman silebilirsin.</p>
+  <p><b>Anki:</b> "Anki'yi bağla"ya tıklarsan Moviglot, kendi bilgisayarında çalışan Anki uygulamasının AnkiConnect eklentisine (127.0.0.1) kart gönderebilir. Kartta kelime, çevirisi, cümle ve çevirisi, videonun bağlantısı ve izlerken ➕ Anki düğmesini kullandıysan o cümlenin kısa ses kaydı ile videodan bir ekran görüntüsü bulunur. Bunlar yalnızca bilgisayarındaki Anki'ye gider, bize asla gelmez.</p>
+  <p><b>Altyazılar:</b> Altyazı izleri YouTube'dan (youtube.com), Netflix'ten (netflix.com ve video sunucuları), Udemy'den (udemy.com ve içerik sunucusu udemycdn.com) ve desteklenen diğer sitelerden, sitelerin kendi oynatıcılarının yüklediği şekilde alınır; Moviglot bu oynatıcıların indirdiği altyazı dosyalarını okur. Moviglot yalnızca desteklenen sitelerde ve popup'taki "Bu sitede çalıştır" ile kendin açtığın sitelerde çalışır (izin yalnızca o site için istenir ve istediğin zaman kapatabilirsin). Altyazıları yüklemek, kendi altyazı katmanını ve transkript panelini göstermek (bu sırada sitenin kendi altyazısını gizlemek) ve öğretmen modu çalışma yaprağı için video başlığını okumak dışında Moviglot bu sitelerde hiçbir şeyi okumaz veya değiştirmez.</p>
   <p><b>Sesli okuma:</b> Dinle düğmesi tarayıcının yerleşik ses motorunu kullanır. Tarayıcına ve seçilen sese göre tarayıcı, üreticisinin çevrimiçi ses hizmetini kullanabilir.</p>
-  <p><b>Öğrenci kodu:</b> Kod, kelime listesinin kendisini (kelimeler, çeviriler, örnek cümleler, video bağlantısı) içeren bir metindir. Hiçbir yere yüklenmez; yalnızca sen kopyalayıp birine gönderirsen paylaşılır.</p>
+  <p><b>Öğrenci kodu:</b> Kod, kelime listesinin kendisini (kelimeler, çeviriler, örnek cümleler, video başlığı ve video bağlantısı) içeren bir metindir. Hiçbir yere yüklenmez; yalnızca sen kopyalayıp birine gönderirsen paylaşılır.</p>
   <p>İletişim: <a href="mailto:whoischannelinfo@gmail.com">whoischannelinfo@gmail.com</a></p>
 </body>
 </html>
